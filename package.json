@@ -1,0 +1,16 @@
+{
+  "name": "brockmore-assist-root",
+  "version": "1.0.0",
+  "description": "Brockmore Assist customer support widget workspace",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix backend && npm install --prefix frontend",
+    "backend": "npm --prefix backend run start",
+    "frontend": "npm --prefix frontend run dev",
+    "dev": "concurrently --kill-others \"npm run backend\" \"npm run frontend\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
